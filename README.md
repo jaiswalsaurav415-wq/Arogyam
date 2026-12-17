@@ -61,7 +61,7 @@ Arogyam provides an integrated platform with two major components:
 **CSV Export:** Enables downloading digital visit records.
 **Client-Side Threshold Rules:** Used for maternal and newborn risk assessment.
 
-## 8. Future Scope
+## 7. Future Scope
 - Integration with a secure cloud-based backend.
 - Real-time SMS-based emergency notifications.
 - Automatic data synchronization after internet connectivity is restored.
@@ -70,7 +70,7 @@ Arogyam provides an integrated platform with two major components:
 - Support for additional regional languages.
 - Integration with existing public healthcare systems.
 
-## 9. Team Members
+## 8. Team Members
 
 **Team Leader:**
 - Saurav Kumar
@@ -82,7 +82,7 @@ Arogyam provides an integrated platform with two major components:
 - Sakshi Kumari
 - Om Satyaranjan Mardi
 
-## 10. Our Mission
+## 9. Our Mission
 Our mission is to make maternal and newborn emergency healthcare more accessible, coordinated, and reliable for rural communities by connecting healthcare workers, hospitals, and families through a unified digital platform.
 **Arogyam – Beyond Connectivity, Into Care.**
 
