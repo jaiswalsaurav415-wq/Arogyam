@@ -86,4 +86,4 @@ Arogyam provides an integrated platform with two major components:
 Our mission is to make maternal and newborn emergency healthcare more accessible, coordinated, and reliable for rural communities by connecting healthcare workers, hospitals, and families through a unified digital platform.
 **Arogyam – Beyond Connectivity, Into Care.**
 
-**Note:** The current version is a browser-based prototype. Offline referral queuing and SMS fallback formatting are demonstrated in the application. Actual SMS transmission, live backend synchronization, and real-time hospital or ambulance integration are future development requirements. The platform is intended to support healthcare coordination and not replace professional medical diagnosis.
+**Note:** The current version is a browser-based prototype. Offline referral queuing and SMS fallback formatting are demonstrated in the application. Actual SMS transmission, live backend synchronization, and real-time hospital or ambulance integration are future development requirements. The platform is intended to support healthcare coordination and not replace professional medical diagnosis.!
